@@ -1,0 +1,12 @@
+{
+  "name": "model-md",
+  "owner": { "name": "leesangb" },
+  "metadata": { "description": "Model-specific Markdown instructions for coding agents." },
+  "plugins": [
+    {
+      "name": "model-md",
+      "source": "./plugins/model-md",
+      "description": "Load Markdown instructions for the active model."
+    }
+  ]
+}

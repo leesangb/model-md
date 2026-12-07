@@ -1,0 +1,12 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "^(startup|compact)$",
+        "hooks": [
+          { "type": "command", "command": "node \"$PLUGIN_ROOT/hooks/session-start.mjs\" codex" }
+        ]
+      }
+    ]
+  }
+}

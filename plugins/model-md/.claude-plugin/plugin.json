@@ -1,0 +1,6 @@
+{
+  "name": "model-md",
+  "version": "0.1.0",
+  "description": "Load Markdown instructions for the active model at startup and after compaction.",
+  "author": { "name": "leesangb" }
+}

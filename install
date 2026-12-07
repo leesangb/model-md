@@ -1,0 +1,25 @@
+#!/bin/sh
+set -eu
+
+usage() {
+  printf '%s\n' 'Usage: ./install <codex|claude>' >&2
+  exit 2
+}
+
+[ "$#" -eq 1 ] || usage
+repo_root=$(CDPATH= cd -P "$(dirname "$0")" && pwd -P)
+
+case "$1" in
+  codex)
+    codex plugin marketplace add "$repo_root"
+    codex plugin add model-md@model-md
+    printf '%s\n' 'Open /hooks in Codex, trust the model-md SessionStart hook, then start a fresh session.'
+    ;;
+  claude)
+    claude plugin marketplace add "$repo_root" --scope user
+    claude plugin install model-md@model-md --scope user
+    ;;
+  *)
+    usage
+    ;;
+esac
