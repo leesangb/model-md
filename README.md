@@ -1,5 +1,7 @@
 # model-md
 
+[한국어](./README.ko.md)
+
 Install once to give Codex and Claude Code different Markdown instructions for each model, in any project. On session startup and after compaction, the plugin reads the files matching the model reported by the harness.
 
 ## Install
